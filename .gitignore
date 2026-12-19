@@ -1,0 +1,19 @@
+## .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.cache
+*.log
+*.pdb
+*.tmp
+*.bak
+publish/
+artifacts/
+
+## OS generated files
+.DS_Store
+Thumbs.db
